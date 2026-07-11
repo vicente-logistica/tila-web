@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TILA — Tecnología Inteligente Logística Argentina</title>
+  <meta name="description" content="TILA es Tecnología Inteligente Logística Argentina: una plataforma con trazabilidad, GPS en tiempo real, estados operativos y control digital." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="TILA — Tecnología Inteligente Logística Argentina" />
+  <meta property="og:description" content="Tecnología inteligente para conectar clientes, empresas y transportistas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./logo-tila.png" />
+  <link rel="icon" type="image/png" href="./logo-tila.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="splash" id="splash">
+    <img src="./logo-tila.png" alt="TILA" class="splash-logo" />
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="TILA inicio">
+      <img src="./logo-tila.png" alt="TILA" class="brand-logo" />
+      <span class="brand-text">TILA</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#sistema">Sistema</a>
+      <a href="#operacion">Operación</a>
+      <a href="#empresas">Empresas</a>
+      <a href="#transportistas">Transportistas</a>
+      <a href="#seguridad">Seguridad</a>
+      <a class="nav-cta" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="grid-bg"></div>
+      <div class="route-map" aria-hidden="true">
+        <svg viewBox="0 0 900 520" preserveAspectRatio="none">
+          <defs>
+            <filter id="glow"><feGaussianBlur stdDeviation="4" result="coloredBlur"/><feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path class="route route-shadow" d="M42 430 C120 300 210 330 290 220 C380 95 500 95 590 170 C690 250 720 370 860 330" />
+          <path class="route" d="M42 430 C120 300 210 330 290 220 C380 95 500 95 590 170 C690 250 720 370 860 330" />
+          <circle class="node n1" cx="42" cy="430" r="7" />
+          <circle class="node n2" cx="290" cy="220" r="7" />
+          <circle class="node n3" cx="590" cy="170" r="7" />
+          <circle class="node n4" cx="860" cy="330" r="7" />
+        </svg>
+      </div>
+
+      <div class="hero-wrap">
+        <div class="hero-logo-card">
+          <img src="./logo-tila.png" alt="TILA Tecnología Inteligente Logística Argentina" />
+        </div>
+        <div class="hero-copy">
+          <span class="eyebrow">Identidad TILA</span>
+          <h1>Tecnología Inteligente Logística Argentina</h1>
+          <p>Una plataforma tecnológica para conectar clientes, empresas y transportistas con trazabilidad, estados claros, comunicación operativa y control digital.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contacto">Solicitar información</a>
+            <a class="btn secondary" href="#transportistas">Quiero transportar</a>
+            <a class="btn whatsapp" href="https://wa.me/5491158689383?text=Hola%20TILA%2C%20quiero%20hablar%20con%20un%20asesor" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div><b>GPS</b><span>seguimiento en vivo</span></div>
+        <div><b>24/7</b><span>soporte operativo</span></div>
+        <div><b>ARG</b><span>enfoque nacional</span></div>
+        <div><b>100%</b><span>trazabilidad digital</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="sistema">
+      <div class="section-head">
+        <span class="eyebrow">Sistema operativo logístico</span>
+        <h2>Una web con el mismo ADN visual de la app.</h2>
+        <p>TILA no se presenta como una plantilla. Se presenta como una plataforma: estados, tarjetas, alertas, paneles y datos claros.</p>
+      </div>
+      <div class="dashboard-grid">
+        <article class="panel panel-main reveal">
+          <div class="panel-top"><span class="badge success">VIAJE EN CURSO</span><span class="code">TILA-AR-2406</span></div>
+          <h3>pilar → san isidro</h3>
+          <p class="muted">Estado: <strong>En camino</strong></p>
+          <div class="green-action">🚛 Retomar viaje activo</div>
+        </article>
+        <article class="panel gps-panel reveal">
+          <span class="label-mini">Cliente</span>
+          <h3>Ver ubicación del chofer</h3>
+          <div class="fake-map tila-live-map" aria-label="Mapa GPS estilo TILA de Puerto Madero a Retiro">
+            <div class="map-water"></div>
+            <span class="road r1"></span><span class="road r2"></span><span class="road r3"></span><span class="road r4"></span><span class="road r5"></span><span class="road r6"></span><span class="road r7"></span><span class="road r8"></span><span class="road r9"></span><span class="road r10"></span><span class="road r11"></span><span class="road r12"></span><span class="road r13"></span><span class="road r14"></span><span class="road r15"></span><span class="road r16"></span><span class="road r17"></span><span class="road r18"></span>
+            <span class="district district-1">Puerto Madero</span>
+            <span class="district district-2">Retiro</span>
+            <span class="district district-3">Microcentro</span>
+            <span class="street street-1">Av. Alicia Moreau de Justo</span>
+            <span class="street street-2">Av. Eduardo Madero</span>
+            <span class="street street-3">Av. del Libertador</span>
+            <span class="street street-4">Av. 9 de Julio</span>
+            <span class="street street-5">Av. Córdoba</span>
+            <span class="street street-6">Av. Corrientes</span>
+            <span class="street street-7">Reconquista</span>
+            <span class="street street-8">Dársena Norte</span>
+            <svg class="map-route" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+              <path id="tilaRoutePath" class="map-route-glow" d="M82 292 C125 260 168 246 202 225 C245 197 252 167 292 150 C332 133 360 122 392 92 C430 56 468 52 522 62" />
+              <path class="map-route-line" d="M82 292 C125 260 168 246 202 225 C245 197 252 167 292 150 C332 133 360 122 392 92 C430 56 468 52 522 62" />
+              <circle class="moving-gps" r="7">
+                <animateMotion dur="7s" repeatCount="indefinite" path="M82 292 C125 260 168 246 202 225 C245 197 252 167 292 150 C332 133 360 122 392 92 C430 56 468 52 522 62" />
+              </circle>
+            </svg>
+            <span class="pin origin"><b>A</b></span>
+            <span class="pin second"><b>B</b></span>
+            <div class="map-chip map-chip-a">Puerto Madero</div>
+            <div class="map-chip map-chip-b">Retiro · CABA</div>
+            <div class="map-gps">● GPS activo</div>
+            <div class="map-update">última actualización hace 2 s</div>
+          </div>
+        </article>
+        <article class="panel reveal">
+          <span class="label-mini">Operación</span>
+          <h3>Pago pendiente</h3>
+          <p>El estado se informa sin interrumpir la trazabilidad del viaje.</p>
+          <div class="warning-line">⏳ Pago pendiente del cliente</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dark-card" id="operacion">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Por qué existe TILA</span>
+          <h2>Para ordenar una logística que durante años funcionó a ciegas.</h2>
+        </div>
+        <div class="copy-block">
+          <p>La carga no puede depender de llamadas perdidas, ubicaciones atrasadas o mensajes dispersos. TILA convierte cada viaje en una operación visible, registrada y entendible para todas las partes.</p>
+          <p>La plataforma no reemplaza al transportista: lo profesionaliza. No reemplaza a la empresa: le da control. No complica al cliente: le da certeza.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="empresas">
+      <div class="section-head compact">
+        <span class="eyebrow">Para empresas</span>
+        <h2>Control operativo sin perder velocidad.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal"><b>GPS en vivo</b><p>Ubicación clara durante el viaje activo, con información de estado y avance.</p></article>
+        <article class="card reveal"><b>Historial auditable</b><p>Viajes, estados, comunicaciones y evidencias quedan organizadas.</p></article>
+        <article class="card reveal"><b>Panel administrativo</b><p>Visibilidad de la operación sin depender de capturas o llamadas.</p></article>
+        <article class="card reveal"><b>Pagos y estados</b><p>Flujo de pago informado, sin bloquear la continuidad operativa.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="transportistas">
+      <div class="transport-card reveal">
+        <div>
+          <span class="eyebrow">Para transportistas</span>
+          <h2>Más claridad para trabajar mejor.</h2>
+          <p>El transportista ve viajes, estados, navegación, soporte y trazabilidad. Menos improvisación. Más operación profesional.</p>
+        </div>
+        <div class="phone-panel">
+          <div class="online">🟢 ONLINE</div>
+          <div class="vehicle">🚛 Mi vehículo · Mercedes-Benz Actros 2045 LS · AG 482 QL</div>
+          <div class="driver-line">Conductor · Carlos Fernández</div>
+          <h3>DESPACHO EN TIEMPO REAL</h3>
+          <p>No hay viajes compatibles pendientes por ahora.</p>
+          <button>💼 MI BILLETERA</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seguridad">
+      <div class="section-head">
+        <span class="eyebrow">Seguridad y trazabilidad</span>
+        <h2>Cada evento importante debe quedar claro.</h2>
+        <p>Cancelaciones, pagos, avance de viaje, chat y soporte no pueden desaparecer en silencio. TILA los convierte en estados visibles.</p>
+      </div>
+      <div class="cards six">
+        <article class="card reveal"><b>Verificación</b><p>Documentación y datos del transportista.</p></article>
+        <article class="card reveal"><b>Evidencias</b><p>Registros digitales de carga y entrega.</p></article>
+        <article class="card reveal"><b>Estados</b><p>Flujo claro desde publicación hasta finalización.</p></article>
+        <article class="card reveal"><b>Alertas</b><p>Avisos visuales y sonoros en eventos críticos.</p></article>
+        <article class="card reveal"><b>Soporte</b><p>Canales separados por rol y necesidad.</p></article>
+        <article class="card reveal"><b>Auditoría</b><p>Historial accesible y ordenado.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-card">
+        <div>
+          <span class="eyebrow">Contacto</span>
+          <h2>Hablemos de TILA.</h2>
+          <p>Para empresas, transportistas o aliados estratégicos.</p>
+          <div class="contact-actions">
+            <a class="contact-btn" href="https://wa.me/5491158689383?text=Hola%2C%20quiero%20recibir%20informaci%C3%B3n%20sobre%20TILA." target="_blank" rel="noopener noreferrer">💬 Hablar por WhatsApp</a>
+            <a class="contact-btn" href="mailto:logisticatila@gmail.com?subject=Consulta%20sobre%20TILA&body=Hola.%0D%0A%0D%0AQuisiera%20recibir%20informaci%C3%B3n%20sobre%20TILA.%0D%0A%0D%0AMuchas%20gracias.">📧 Enviar correo</a>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:logisticatila@gmail.com">logisticatila@gmail.com</a>
+            <a href="https://wa.me/5491158689383" target="_blank" rel="noopener noreferrer">+54 9 11 5868-9383</a>
+          </div>
+        </div>
+        <form id="contactForm">
+          <input name="nombre" placeholder="Nombre completo" required />
+          <input name="empresa" placeholder="Empresa / actividad" />
+          <input name="email" type="email" placeholder="Correo electrónico" required />
+          <select name="tipo"><option>Me interesa TILA como...</option><option>Empresa</option><option>Transportista</option><option>Cliente</option></select>
+          <textarea name="mensaje" placeholder="Contanos qué necesitás" required></textarea>
+          <button class="btn primary" type="submit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="legal-modal" id="terminos" aria-modal="true" role="dialog" aria-labelledby="terminos-title">
+      <a class="legal-backdrop" href="#inicio" aria-label="Cerrar términos"></a>
+      <div class="legal-dialog">
+        <a class="legal-close" href="#inicio" aria-label="Cerrar">×</a>
+      <div class="section-head compact">
+        <span class="eyebrow">Legal</span>
+        <h2 id="terminos-title">Términos y Condiciones</h2>
+        <p>Última actualización: Junio 2025 · TILA — Tecnología Inteligente Logística Argentina.</p>
+      </div>
+      <div class="legal-card">
+        <details class="legal-item"><summary>1. Naturaleza de la plataforma</summary><div><p>TILA (Tecnología Inteligente Logística Argentina) es una plataforma tecnológica de intermediación logística que conecta a clientes que necesitan transportar cargas con transportistas independientes disponibles para realizar el servicio.</p><p>TILA no es una empresa de transporte ni empleadora de los choferes. Su función es exclusivamente la intermediación tecnológica, poniendo a disposición infraestructura digital para coordinar, monitorear y registrar servicios de flete.</p></div></details><details class="legal-item"><summary>2. Definiciones</summary><div><p>TILA: la plataforma tecnológica y sus operadores.</p><p>Cliente: persona física o jurídica que publica una solicitud de carga en la plataforma.</p><p>Transportista / Chofer: persona física que presta el servicio de flete de forma independiente.</p><p>Usuario: todo aquel con cuenta activa en TILA, sea cliente o transportista.</p><p>Viaje / Carga: solicitud de servicio de transporte publicada por un cliente y aceptada por un transportista.</p></div></details><details class="legal-item"><summary>3. Registro y acceso</summary><div><p>Para operar en TILA es obligatorio crear una cuenta con datos verídicos. El usuario es responsable de mantener la confidencialidad de sus credenciales. TILA se reserva el derecho de verificar la identidad de los usuarios y rechazar o suspender cuentas.</p><p>Los transportistas deben completar un proceso de validación documental antes de poder aceptar viajes.</p></div></details><details class="legal-item"><summary>4. Procesador de pagos — Mercado Pago</summary><div><p>Los pagos de los servicios de flete son procesados exclusivamente a través de Mercado Pago. TILA no almacena datos de tarjetas ni instrumentos de pago.</p><p>Los montos cobrados se desglosan en tarifa al cliente, pago al transportista y comisión de la plataforma.</p></div></details><details class="legal-item"><summary>5. Comisiones, liquidaciones y billetera del chofer</summary><div><p>TILA cobra una comisión sobre cada viaje finalizado conforme a las tarifas publicadas en la plataforma. El saldo resultante se acredita en la billetera virtual del transportista.</p><p>La liquidación se realiza previa solicitud del transportista. TILA se reserva un plazo de procesamiento de hasta 5 días hábiles.</p></div></details><details class="legal-item"><summary>6. Contracargos, reclamos y retención preventiva</summary><div><p>Ante contracargos, reclamos o indicios de fraude, TILA puede retener preventivamente fondos hasta resolver la disputa.</p><p>Los reclamos deben presentarse dentro de las 48 horas de finalizado el viaje.</p></div></details><details class="legal-item"><summary>7. Chat interno como registro auditable</summary><div><p>El sistema de mensajería interno entre clientes, transportistas y soporte queda almacenado y puede ser utilizado como evidencia ante disputas o reclamos.</p></div></details><details class="legal-item"><summary>8. Evidencias fotográficas, documentación y comprobantes</summary><div><p>Los transportistas pueden y deben registrar evidencias fotográficas del retiro y entrega de cargas. Estas imágenes quedan almacenadas en la plataforma y son accesibles para cliente y administrador.</p></div></details><details class="legal-item"><summary>9. GPS, tracking y limitación de responsabilidad</summary><div><p>TILA ofrece seguimiento GPS en tiempo real de los viajes activos. Esta funcionalidad requiere que el transportista active la ubicación en su dispositivo.</p><p>El tracking es una herramienta de transparencia operativa, no un sistema de control laboral.</p></div></details><details class="legal-item"><summary>10. Fraude, manipulación y uso indebido</summary><div><p>Está prohibido manipular ubicación GPS, presentar documentación falsa, eludir el sistema de cobro, crear cuentas falsas o utilizar la plataforma para actividades ilícitas.</p><p>La detección de estas conductas puede derivar en suspensión de cuenta, retención de fondos y acciones legales.</p></div></details><details class="legal-item"><summary>11. Documentación obligatoria del transportista</summary><div><p>Para operar como transportista es obligatorio mantener vigente DNI, licencia habilitante, seguro, VTV/RTO, cédula verde, antecedentes penales y documentación exigida por la normativa vigente.</p></div></details><details class="legal-item"><summary>12. Cargas prohibidas y restricciones</summary><div><p>Se prohíbe transportar sustancias ilegales, armas, explosivos, material biológico peligroso y todo bien vedado por la legislación argentina.</p><p>Cargas sensibles o de alto valor deben declararse explícitamente y pueden requerir autorización previa.</p></div></details><details class="legal-item"><summary>13. Suspensión y baja de cuentas</summary><div><p>TILA puede suspender o dar de baja cuentas ante incumplimientos, documentación inválida, fraude, calificaciones bajas, reclamos graves o resolución propia de la plataforma.</p></div></details><details class="legal-item"><summary>14. Protección de datos personales — Ley 25.326</summary><div><p>TILA trata los datos personales conforme a la Ley de Protección de Datos Personales N° 25.326 de la República Argentina.</p><p>El titular de los datos tiene derecho a acceder, rectificar, actualizar y suprimir su información.</p></div></details><details class="legal-item"><summary>15. Evidencia digital y conservación de registros</summary><div><p>TILA conserva registros de viajes, pagos, chats, evidencias fotográficas y datos de ubicación por un período mínimo de 5 años o el plazo legal aplicable.</p></div></details><details class="legal-item"><summary>16. Fuerza mayor</summary><div><p>TILA no será responsable por incumplimientos derivados de causas fuera de su control razonable, incluyendo fallas de terceros, cortes de telecomunicaciones, desastres naturales o actos de autoridad pública.</p></div></details><details class="legal-item"><summary>17. Reclamos, mediación y jurisdicción</summary><div><p>Las partes se comprometen a intentar una resolución amigable. Si no hay acuerdo, se someten a mediación previa obligatoria y a la jurisdicción de los Tribunales Ordinarios de la Ciudad Autónoma de Buenos Aires.</p></div></details><details class="legal-item"><summary>18. Modificaciones</summary><div><p>TILA se reserva el derecho de modificar estos Términos y Condiciones. Los cambios serán publicados o notificados dentro de la plataforma.</p></div></details>
+      </div>
+      </div>
+    </section>
+
+    <section class="legal-modal" id="privacidad" aria-modal="true" role="dialog" aria-labelledby="privacidad-title">
+      <a class="legal-backdrop" href="#inicio" aria-label="Cerrar política de privacidad"></a>
+      <div class="legal-dialog">
+        <a class="legal-close" href="#inicio" aria-label="Cerrar">×</a>
+      <div class="section-head compact">
+        <span class="eyebrow">Protección de datos</span>
+        <h2 id="privacidad-title">Política de Privacidad</h2>
+        <p>Tratamiento de datos personales conforme a la Ley 25.326 de la República Argentina.</p>
+      </div>
+      <div class="legal-card">
+        <details class="legal-item"><summary>1. Datos recolectados</summary><div><p>Datos de identificación: nombre y apellido, DNI, CUIT/CUIL, correo electrónico y teléfono.</p><p>Datos de vehículo de transportistas: patente, tipo de vehículo, marca, modelo, año y categoría legal.</p><p>Datos de pago: alias CBU/CVU, banco o billetera virtual y titular de cuenta. TILA no almacena datos de tarjetas.</p><p>Datos operativos: origen y destino de viajes, tipo de carga, precios, estados e historial.</p><p>Datos técnicos: IP, dispositivo, sistema operativo, navegador, logs de acceso y actividad.</p></div></details><details class="legal-item"><summary>2. Finalidades del tratamiento</summary><div><p>Prestar el servicio de intermediación logística, verificar usuarios, procesar pagos, gestionar disputas, cumplir obligaciones legales, mejorar la seguridad y comunicar cambios relevantes.</p><p>TILA no vende, cede ni comercializa datos personales a terceros con fines de marketing.</p></div></details><details class="legal-item"><summary>3. Datos de ubicación GPS</summary><div><p>Durante viajes activos se recolecta geolocalización del dispositivo del transportista para mostrar posición al cliente, registrar trayecto y calcular tiempos estimados.</p><p>El transportista puede desactivar la ubicación, lo que afectará la visibilidad del tracking.</p></div></details><details class="legal-item"><summary>4. Documentación de transportistas</summary><div><p>DNI, licencia, VTV/RTO, seguro, cédula verde, antecedentes penales y documentación habilitante son tratados con confidencialidad y accesibles solo por el equipo de validación y autoridades cuando corresponda.</p></div></details><details class="legal-item"><summary>5. Evidencias fotográficas</summary><div><p>Las fotografías de retiro y entrega quedan almacenadas y pueden ser utilizadas en reclamos o requerimientos judiciales.</p></div></details><details class="legal-item"><summary>6. Mensajes y chats</summary><div><p>Los chats internos entre clientes, transportistas y soporte son almacenados como parte del registro auditable del viaje.</p></div></details><details class="legal-item"><summary>7. Datos de pagos</summary><div><p>Los pagos son procesados por Mercado Pago. TILA recibe confirmación del resultado y el identificador de transacción, pero no accede a datos de instrumentos de pago.</p></div></details><details class="legal-item"><summary>8. Logs técnicos</summary><div><p>La plataforma registra eventos técnicos, errores, llamadas a API y actividad para mantenimiento, seguridad y diagnóstico.</p></div></details><details class="legal-item"><summary>9. Conservación de datos</summary><div><p>Los datos son conservados durante la vigencia de la cuenta y por un período mínimo de 5 años tras la baja o el plazo exigido por la normativa aplicable.</p></div></details><details class="legal-item"><summary>10. Derechos ARCO — Ley 25.326</summary><div><p>El titular puede solicitar acceso, rectificación, cancelación u oposición respecto de sus datos personales.</p><p>Las solicitudes deben enviarse a logisticatila@gmail.com indicando nombre completo, DNI y derecho que desea ejercer.</p></div></details><details class="legal-item"><summary>11. Seguridad de los datos</summary><div><p>TILA implementa medidas técnicas y organizativas para proteger los datos contra acceso no autorizado, pérdida, alteración o divulgación.</p></div></details><details class="legal-item"><summary>12. Modificaciones a esta política</summary><div><p>TILA puede modificar esta Política de Privacidad. Los cambios serán publicados con fecha de actualización.</p></div></details><details class="legal-item"><summary>13. Contacto</summary><div><p>Para consultas de privacidad: logisticatila@gmail.com. Jurisdicción: República Argentina.</p></div></details>
+      </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <img src="./logo-tila.png" alt="TILA" />
+    <p>TILA — Tecnología Inteligente Logística Argentina</p>
+    <p>República Argentina · logisticatila@gmail.com · +54 9 11 5868-9383</p>
+    <div class="footer-links">
+      <a href="#terminos">Términos y Condiciones</a>
+      <span>·</span>
+      <a href="#privacidad">Política de Privacidad</a>
+    </div>
+    <p class="copyright">© 2026 TILA · Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

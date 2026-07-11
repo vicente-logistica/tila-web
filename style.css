@@ -1,0 +1,397 @@
+:root{--black:#000;--bg:#050505;--panel:#161616;--panel2:#202020;--line:#333;--gold:#fcc403;--gold2:#ffd740;--text:#f4f4f4;--muted:#aaa;--green:#11d66b;--red:#ef4444;--orange:#fb923c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.splash{position:fixed;inset:0;z-index:50;background:#000;display:grid;place-items:center;transition:opacity .8s ease,visibility .8s ease}.splash.hide{opacity:0;visibility:hidden}.splash-logo{width:min(440px,74vw);border-radius:16px;filter:drop-shadow(0 0 40px rgba(252,196,3,.2));animation:logoIn 1s ease both}@keyframes logoIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}.topbar{position:fixed;z-index:20;top:0;left:0;right:0;height:82px;background:rgba(0,0,0,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(252,196,3,.12)}.topbar,.nav,.brand{display:flex;align-items:center}.topbar{justify-content:space-between;padding:0 6vw}.brand{gap:12px;font-weight:900;letter-spacing:.04em}.brand-logo{width:54px;height:54px;object-fit:contain;border-radius:8px}.brand-text{color:#fff}.nav{gap:28px;font-weight:800;color:#bbb;font-size:14px}.nav a:hover{color:var(--gold)}.nav-cta{border:1px solid rgba(252,196,3,.5);padding:13px 20px;border-radius:12px;color:var(--gold)!important}.menu-btn{display:none;background:none;border:0;width:40px;height:40px}.menu-btn span{display:block;height:2px;background:#fff;margin:8px}.hero{position:relative;min-height:100vh;padding:124px 6vw 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:radial-gradient(circle at 65% 30%,rgba(252,196,3,.1),transparent 35%),#000}.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(252,196,3,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(252,196,3,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(circle at center,#000 0,transparent 70%);opacity:.8}.route-map{position:absolute;inset:14% -8% auto 40%;height:62%;opacity:.7}.route{fill:none;stroke:var(--gold);stroke-width:3;stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 3.2s ease forwards;filter:url(#glow)}.route-shadow{stroke:rgba(252,196,3,.12);stroke-width:18;filter:none}.node{fill:var(--gold);filter:url(#glow);opacity:0;animation:node .6s ease forwards}.n1{animation-delay:.5s}.n2{animation-delay:1.1s}.n3{animation-delay:1.8s}.n4{animation-delay:2.6s}@keyframes draw{to{stroke-dashoffset:0}}@keyframes node{to{opacity:1}}.hero-wrap{position:relative;z-index:2;display:grid;grid-template-columns:360px 1fr;gap:54px;align-items:center;max-width:1260px;margin:auto 0}.hero-logo-card{background:linear-gradient(180deg,#050505,#000);border:1px solid rgba(252,196,3,.25);border-radius:28px;padding:18px;box-shadow:0 0 70px rgba(252,196,3,.08)}.hero-logo-card img{width:100%;display:block;border-radius:18px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.24em;font-weight:900;font-size:12px}.hero h1,.section h2{font-size:clamp(42px,7vw,98px);line-height:.95;margin:18px 0;font-weight:900;letter-spacing:-.06em}.hero p,.section-head p,.copy-block p,.text-body{color:#cfcfcf;font-size:clamp(17px,2vw,21px);line-height:1.65}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{border:0;border-radius:16px;padding:18px 24px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}.primary{background:var(--gold);color:#000}.secondary{background:#202020;border:1px solid rgba(252,196,3,.35);color:#fff}.whatsapp{background:#1ecb66;color:#001b0b}.stats-strip{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(252,196,3,.15);background:rgba(15,15,15,.78);backdrop-filter:blur(18px);margin:80px -6vw 0}.stats-strip div{padding:34px 20px;text-align:center;border-right:1px solid #222}.stats-strip b{display:block;font-size:30px;color:var(--gold);font-weight:900}.stats-strip span{display:block;color:#888;text-transform:uppercase;letter-spacing:.18em;font-size:11px;margin-top:8px}.section{padding:110px 6vw;position:relative}.section--surface,.dark-card{background:#0b0b0b}.section-head{max-width:860px;text-align:center;margin:0 auto 60px}.section-head.compact{text-align:left;margin-left:0}.dashboard-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px;max-width:1160px;margin:auto}.panel,.card,.form-card,.contact-card,.phone-panel,.transport-card{background:linear-gradient(180deg,#1a1a1a,#111);border:1px solid #2d2d2d;border-radius:28px}.panel{padding:28px;box-shadow:0 18px 60px rgba(0,0,0,.4)}.panel-main{border:3px solid #08d65f;background:#031e0e}.panel-top{display:flex;justify-content:space-between;align-items:center}.badge{font-size:12px;font-weight:900;border-radius:999px;padding:9px 12px}.success{background:#0ac75d;color:#001b09}.code,.label-mini{color:#888;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.panel h3{text-transform:lowercase;font-size:30px;color:var(--gold);margin:20px 0 6px}.muted{color:#aaa}.muted strong{color:#2cff7e}.green-action{background:#08d65f;color:#001b09;font-weight:900;border-radius:20px;padding:24px;text-align:center;margin-top:26px;font-size:22px}.fake-map{height:180px;border-radius:22px;background:linear-gradient(135deg,#111,#050505);position:relative;overflow:hidden;border:1px solid #333}.fake-map:before{content:"";position:absolute;inset:0;background:linear-gradient(45deg,transparent 48%,rgba(252,196,3,.12) 49%,rgba(252,196,3,.12) 51%,transparent 52%),linear-gradient(-45deg,transparent 48%,rgba(255,255,255,.06) 49%,rgba(255,255,255,.06) 51%,transparent 52%);background-size:50px 50px}.pin{position:absolute;left:58%;top:44%;width:20px;height:20px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 8px rgba(252,196,3,.2),0 0 30px var(--gold)}.pin.second{left:45%;top:58%;background:#48ff87;box-shadow:0 0 0 8px rgba(72,255,135,.2),0 0 30px #48ff87}.warning-line{border:1px solid #b45309;background:#431407;color:#fed7aa;border-radius:14px;padding:16px;text-align:center;font-weight:900;margin-top:18px}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;max-width:1180px;margin:auto}.copy-block{border-left:3px solid var(--gold);padding-left:30px}.cards,.cards-4,.tech-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.cards.six{grid-template-columns:repeat(3,1fr)}.card{padding:30px;border-left:3px solid var(--gold);min-height:180px}.card b{display:block;font-size:21px;color:#fff;margin-bottom:12px}.card p{color:#aaa;line-height:1.6}.transport-card,.contact-card{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1180px;margin:auto;padding:36px;border-left:4px solid var(--gold)}.phone-panel{padding:28px;text-align:center}.online{display:inline-block;background:#12d66b;color:#001b09;padding:18px 34px;border-radius:26px;font-weight:900;margin-bottom:22px}.vehicle{background:#2a2a2e;border:1px solid #444;border-radius:18px;padding:14px;margin-bottom:24px}.phone-panel h3{font-size:42px;line-height:1;color:var(--gold);margin:20px 0}.phone-panel button{background:#242424;border:2px solid var(--gold);color:var(--gold);border-radius:18px;padding:18px 42px;font-weight:900}.contact-links{display:grid;gap:12px;margin-top:24px}.contact-links a{background:#202020;border:1px solid #333;border-radius:16px;padding:18px;color:#fff;font-weight:800}form{display:grid;gap:14px}input,select,textarea{width:100%;background:#0e0e0e;border:1px solid #333;color:#fff;border-radius:14px;padding:17px;font:inherit}textarea{min-height:120px;resize:vertical}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(252,196,3,.12)}.footer{padding:70px 6vw;text-align:center;border-top:1px solid #222;background:#000;color:#888}.footer img{width:160px;border-radius:12px;margin-bottom:24px}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:translateY(0)}@media(max-width:900px){.topbar{height:74px;padding:0 22px}.menu-btn{display:block}.nav{position:fixed;top:74px;left:16px;right:16px;background:#111;border:1px solid #333;border-radius:18px;padding:18px;display:none;flex-direction:column;align-items:stretch}.nav.open{display:flex}.hero{padding:100px 22px 0}.hero-wrap,.split,.transport-card,.contact-card{grid-template-columns:1fr}.hero-logo-card{max-width:330px;margin:auto}.hero h1,.section h2{font-size:46px}.stats-strip{grid-template-columns:repeat(2,1fr);margin:50px -22px 0}.dashboard-grid,.cards,.cards-4,.cards.six{grid-template-columns:1fr}.section{padding:80px 22px}.route-map{left:0;right:0;opacity:.35}.footer img{width:120px}}
+
+
+/* Ajustes finales TILA: logo animado, mapa estilo app y camión moderno */
+.brand-logo,.hero-logo-card img,.footer img,.splash-logo{animation:tilaLogoBreath 4.8s ease-in-out infinite;transform-origin:center;will-change:transform,filter}.hero-logo-card:hover img,.brand:hover .brand-logo{filter:drop-shadow(0 0 28px rgba(252,196,3,.35)) brightness(1.06)}@keyframes tilaLogoBreath{0%,100%{transform:scale(.985);filter:drop-shadow(0 0 14px rgba(252,196,3,.14))}50%{transform:scale(1.015);filter:drop-shadow(0 0 30px rgba(252,196,3,.28))}}
+.hero h1{max-width:920px}.hero-copy .eyebrow{color:var(--gold)}
+.fake-map{height:220px;border-radius:22px;background:#080b0d;position:relative;overflow:hidden;border:1px solid rgba(252,196,3,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.03),0 20px 60px rgba(0,0,0,.35)}
+.fake-map:before{content:"";position:absolute;inset:-20px;background:linear-gradient(27deg,transparent 0 12%,rgba(255,255,255,.08) 12.4% 13.2%,transparent 13.6% 32%,rgba(255,255,255,.08) 32.4% 33.2%,transparent 33.6% 100%),linear-gradient(118deg,transparent 0 18%,rgba(255,255,255,.06) 18.4% 19.1%,transparent 19.5% 45%,rgba(255,255,255,.06) 45.4% 46%,transparent 46.5% 100%),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(0deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:100% 100%,100% 100%,42px 42px,42px 42px;opacity:.98}
+.fake-map:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 24% 72%,rgba(252,196,3,.16),transparent 22%),radial-gradient(circle at 78% 22%,rgba(72,255,135,.14),transparent 20%),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.5));pointer-events:none}.map-water{position:absolute;right:-30px;top:-20px;width:118px;height:250px;background:linear-gradient(180deg,rgba(14,57,80,.52),rgba(5,20,32,.78));transform:rotate(8deg);border-left:1px solid rgba(252,196,3,.18);filter:blur(.1px)}
+.street{position:absolute;z-index:2;color:rgba(234,234,234,.48);font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 8px #000}.street-1{left:34px;bottom:34px;transform:rotate(-18deg)}.street-2{left:138px;top:74px;transform:rotate(-6deg)}.street-3{right:36px;top:48px;transform:rotate(-20deg)}.street-4{left:82px;top:38px;transform:rotate(16deg)}.map-route{position:absolute;inset:0;z-index:5;overflow:visible}.map-route-glow,.map-route-line{fill:none;stroke-linecap:round;stroke-linejoin:round}.map-route-glow{stroke:rgba(252,196,3,.24);stroke-width:13;filter:blur(2px)}.map-route-line{stroke:var(--gold);stroke-width:4;stroke-dasharray:13 8;animation:routeFlow 1.8s linear infinite;filter:drop-shadow(0 0 10px rgba(252,196,3,.65))}@keyframes routeFlow{to{stroke-dashoffset:-42}}
+.pin{z-index:7;position:absolute;width:26px;height:26px;background:var(--gold);border-radius:50%;display:grid;place-items:center;color:#000;font-size:11px;font-weight:900;box-shadow:0 0 0 8px rgba(252,196,3,.18),0 0 30px var(--gold);left:calc(15% - 13px);top:calc(73% - 13px)}.pin.second{left:calc(81% - 13px);top:calc(23% - 13px);background:#48ff87;box-shadow:0 0 0 8px rgba(72,255,135,.18),0 0 30px #48ff87}.pin b{line-height:1}.map-chip{position:absolute;z-index:8;background:rgba(0,0,0,.78);border:1px solid rgba(252,196,3,.35);color:#f4f4f4;border-radius:999px;padding:8px 10px;font-size:11px;font-weight:900;letter-spacing:.04em}.map-chip-a{left:14px;bottom:20px}.map-chip-b{right:16px;top:20px;border-color:rgba(72,255,135,.42)}.map-gps{position:absolute;z-index:9;left:14px;top:14px;background:rgba(3,30,14,.92);border:1px solid rgba(72,255,135,.5);color:#48ff87;border-radius:999px;padding:8px 11px;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;box-shadow:0 0 20px rgba(72,255,135,.13)}
+.driver-line{background:#121212;border:1px solid rgba(252,196,3,.22);border-radius:14px;padding:12px;margin:-10px 0 22px;color:#ddd;font-weight:800;font-size:14px}.vehicle{border-color:rgba(252,196,3,.45)!important;color:#fff;font-weight:900}
+@media(max-width:900px){.fake-map{height:210px}.street{font-size:8px}.map-chip{font-size:10px;padding:7px 9px}}
+
+
+/* ===== TILA FINAL: logo premium iluminado, botones de contacto y legal ===== */
+.brand-logo,
+.hero-logo-card img,
+.splash-logo,
+.footer img{
+  animation: tilaGoldAura 4.8s ease-in-out infinite;
+  will-change: filter;
+}
+
+.hero-logo-card,
+.brand-logo,
+.footer img{
+  transition: filter .35s ease, box-shadow .35s ease;
+}
+
+.hero-logo-card:hover,
+.brand-logo:hover,
+.footer img:hover{
+  filter: drop-shadow(0 0 22px rgba(252,196,3,.45)) drop-shadow(0 0 46px rgba(252,196,3,.14));
+}
+
+@keyframes tilaGoldAura{
+  0%,100%{
+    filter: drop-shadow(0 0 12px rgba(252,196,3,.16)) drop-shadow(0 0 30px rgba(252,196,3,.08));
+  }
+  45%{
+    filter: drop-shadow(0 0 24px rgba(252,196,3,.38)) drop-shadow(0 0 60px rgba(252,196,3,.16));
+  }
+  65%{
+    filter: drop-shadow(0 0 18px rgba(252,196,3,.28)) drop-shadow(0 0 42px rgba(252,196,3,.12));
+  }
+}
+
+/* Mantiene la entrada sin zoom permanente: logo firme, iluminación premium */
+.splash-logo{
+  transform: none;
+  animation: logoIn .9s ease both, tilaGoldAura 4.8s ease-in-out infinite .9s;
+}
+
+.contact-actions{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  margin:22px 0 14px;
+}
+
+.contact-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:14px 18px;
+  border-radius:14px;
+  border:1px solid rgba(252,196,3,.55);
+  background:linear-gradient(180deg,#161616,#090909);
+  color:var(--gold);
+  font-weight:900;
+  box-shadow:0 12px 34px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.03);
+  transition:transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
+}
+
+.contact-btn:hover{
+  transform:translateY(-2px);
+  background:var(--gold);
+  color:#000;
+  box-shadow:0 18px 46px rgba(252,196,3,.17);
+}
+
+.legal-wrap{
+  padding-top:70px;
+}
+
+.legal-card{
+  max-width:980px;
+  margin:0 auto;
+  background:linear-gradient(180deg,#161616,#090909);
+  border:1px solid rgba(252,196,3,.18);
+  border-radius:28px;
+  padding:18px;
+  box-shadow:0 18px 70px rgba(0,0,0,.35);
+}
+
+.legal-item{
+  border:1px solid #2b2b2b;
+  border-radius:18px;
+  background:#0c0c0c;
+  margin:10px 0;
+  overflow:hidden;
+}
+
+.legal-item summary{
+  cursor:pointer;
+  list-style:none;
+  padding:18px 20px;
+  font-weight:900;
+  color:var(--gold);
+}
+
+.legal-item summary::-webkit-details-marker{display:none}
+
+.legal-item summary::after{
+  content:"+";
+  float:right;
+  color:#777;
+  font-weight:900;
+}
+
+.legal-item[open] summary::after{content:"–";color:var(--gold)}
+
+.legal-item div{
+  padding:0 20px 18px;
+  color:#c9c9c9;
+  line-height:1.72;
+  font-size:14px;
+}
+
+.legal-item p{
+  margin:10px 0 0;
+}
+
+.footer-links{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:18px;
+  color:var(--gold);
+  font-weight:800;
+}
+
+.footer-links a:hover{
+  color:#fff;
+}
+
+.copyright{
+  margin-top:12px!important;
+  color:#666!important;
+  font-size:13px;
+}
+
+@media(max-width:720px){
+  .contact-actions{grid-template-columns:1fr}
+  .legal-card{padding:10px;border-radius:22px}
+  .legal-item summary{padding:16px}
+  .legal-item div{padding:0 16px 16px}
+}
+
+
+/* ===== TILA FINAL PRO: legales en modal + logo iluminado fluido ===== */
+.brand-logo,
+.hero-logo-card img,
+.footer img,
+.splash-logo{
+  animation: tilaLogoGlow 5.2s ease-in-out infinite !important;
+  transform: none !important;
+  will-change: filter, opacity;
+}
+
+.hero-logo-card,
+.brand,
+.footer{
+  position: relative;
+}
+
+.hero-logo-card{
+  overflow: hidden;
+}
+
+.brand{
+  overflow: visible;
+}
+
+.hero-logo-card::after{
+  content:"";
+  position:absolute;
+  inset:-35%;
+  background:linear-gradient(105deg, transparent 38%, rgba(252,196,3,.00) 43%, rgba(252,196,3,.22) 50%, rgba(255,255,255,.10) 53%, rgba(252,196,3,.00) 60%, transparent 68%);
+  transform:translateX(-130%) rotate(8deg);
+  animation: tilaLogoSweep 6.5s ease-in-out infinite;
+  pointer-events:none;
+  mix-blend-mode:screen;
+}
+
+.brand::after{
+  content:"";
+  position:absolute;
+  left:-10px;
+  top:50%;
+  width:78px;
+  height:78px;
+  border-radius:22px;
+  transform:translateY(-50%);
+  background:radial-gradient(circle, rgba(252,196,3,.18), transparent 62%);
+  opacity:.55;
+  animation: tilaMiniAura 5.2s ease-in-out infinite;
+  pointer-events:none;
+  z-index:-1;
+}
+
+.hero-logo-card:hover img,
+.brand:hover .brand-logo,
+.footer img:hover{
+  filter:drop-shadow(0 0 18px rgba(252,196,3,.48)) drop-shadow(0 0 55px rgba(252,196,3,.22)) brightness(1.10) contrast(1.04) !important;
+}
+
+@keyframes tilaLogoGlow{
+  0%,100%{
+    filter:drop-shadow(0 0 6px rgba(252,196,3,.10)) drop-shadow(0 0 18px rgba(252,196,3,.08)) brightness(1);
+  }
+  42%{
+    filter:drop-shadow(0 0 16px rgba(252,196,3,.36)) drop-shadow(0 0 46px rgba(252,196,3,.20)) brightness(1.08) contrast(1.04);
+  }
+  58%{
+    filter:drop-shadow(0 0 22px rgba(252,196,3,.46)) drop-shadow(0 0 70px rgba(252,196,3,.24)) brightness(1.12) contrast(1.05);
+  }
+}
+
+@keyframes tilaLogoSweep{
+  0%,30%{transform:translateX(-130%) rotate(8deg); opacity:0;}
+  42%{opacity:1;}
+  58%{transform:translateX(130%) rotate(8deg); opacity:.85;}
+  70%,100%{transform:translateX(130%) rotate(8deg); opacity:0;}
+}
+
+@keyframes tilaMiniAura{
+  0%,100%{opacity:.25; transform:translateY(-50%) scale(.96)}
+  50%{opacity:.75; transform:translateY(-50%) scale(1.08)}
+}
+
+/* Legales como modal: no ocupan espacio permanente en la página */
+.legal-modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  padding:92px 22px 28px;
+  background:rgba(0,0,0,.72);
+  backdrop-filter:blur(10px);
+}
+
+.legal-modal:target{
+  display:block;
+}
+
+.legal-backdrop{
+  position:absolute;
+  inset:0;
+  display:block;
+}
+
+.legal-dialog{
+  position:relative;
+  z-index:2;
+  max-width:1050px;
+  max-height:calc(100vh - 120px);
+  margin:0 auto;
+  overflow:auto;
+  padding:34px;
+  border-radius:30px;
+  background:linear-gradient(180deg,#0f0f0f,#050505);
+  border:1px solid rgba(252,196,3,.34);
+  box-shadow:0 24px 90px rgba(0,0,0,.70),0 0 70px rgba(252,196,3,.08);
+}
+
+.legal-close{
+  position:sticky;
+  float:right;
+  top:0;
+  z-index:5;
+  width:46px;
+  height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-left:auto;
+  border-radius:14px;
+  background:#151515;
+  border:1px solid rgba(252,196,3,.45);
+  color:var(--gold);
+  font-size:30px;
+  line-height:1;
+  font-weight:900;
+}
+
+.legal-dialog .section-head{
+  margin:0 0 26px;
+  max-width:780px;
+}
+
+.legal-dialog .section-head h2{
+  font-size:clamp(34px,5vw,68px);
+  line-height:.95;
+  margin:12px 0 10px;
+}
+
+.legal-dialog .legal-card{
+  max-width:none;
+}
+
+body:has(.legal-modal:target){
+  overflow:hidden;
+}
+
+@media(max-width:720px){
+  .legal-modal{padding:82px 12px 18px}
+  .legal-dialog{padding:20px;border-radius:22px;max-height:calc(100vh - 100px)}
+  .legal-close{width:42px;height:42px;font-size:26px}
+}
+
+/* ===== PATCH FINAL TILA: contacto limpio, mapa completo y apertura arriba ===== */
+.contact-links{display:none!important}
+.footer-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
+.contact-btn.small{display:inline-flex;align-items:center;justify-content:center;min-width:150px;padding:13px 18px;border-radius:14px;text-decoration:none}
+
+/* Mapa estilo app: calles en toda la tarjeta, sin zonas negras vacías */
+.fake-map{
+  height:240px!important;
+  background:#05080a!important;
+  background-image:
+    radial-gradient(circle at 18% 72%,rgba(252,196,3,.12),transparent 22%),
+    radial-gradient(circle at 82% 24%,rgba(72,255,135,.12),transparent 23%),
+    linear-gradient(135deg,#080b0d,#020303)!important;
+}
+.fake-map:before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  background:
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(0deg,rgba(255,255,255,.030) 1px,transparent 1px)!important;
+  background-size:34px 34px!important;
+  opacity:1!important;
+  z-index:0!important;
+}
+.fake-map:after{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  background:
+    linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.32)),
+    radial-gradient(circle at 50% 50%,transparent 35%,rgba(0,0,0,.28) 100%)!important;
+  z-index:6!important;
+  pointer-events:none!important;
+}
+.map-water{right:-10px!important;top:-30px!important;width:96px!important;height:310px!important;opacity:.7!important;z-index:1!important}
+.road{position:absolute;height:3px;background:rgba(220,220,220,.12);border-radius:999px;box-shadow:0 0 0 1px rgba(255,255,255,.015);z-index:2;transform-origin:left center}.road::after{content:"";position:absolute;inset:1px 0;background:rgba(0,0,0,.20);border-radius:999px}.r1{left:-20px;top:48px;width:380px;transform:rotate(8deg)}.r2{left:-35px;top:96px;width:420px;transform:rotate(-13deg)}.r3{left:25px;top:162px;width:370px;transform:rotate(15deg)}.r4{left:60px;top:12px;width:290px;transform:rotate(52deg)}.r5{left:112px;top:-8px;width:330px;transform:rotate(76deg)}.r6{left:190px;top:-25px;width:350px;transform:rotate(102deg)}.r7{left:260px;top:10px;width:300px;transform:rotate(118deg)}.r8{left:10px;top:212px;width:330px;transform:rotate(-25deg)}.r9{left:150px;top:135px;width:240px;transform:rotate(-38deg)}.r10{left:235px;top:72px;width:210px;transform:rotate(28deg)}.r11{left:40px;top:132px;width:220px;transform:rotate(40deg)}.r12{left:75px;top:202px;width:300px;transform:rotate(-3deg)}
+.street{z-index:9!important;color:rgba(234,234,234,.58)!important;background:rgba(0,0,0,.18);padding:2px 4px;border-radius:6px}.street-5{right:72px;bottom:52px;transform:rotate(-8deg)}.street-6{left:216px;top:112px;transform:rotate(76deg)}.street-7{left:94px;top:126px;transform:rotate(46deg)}.street-8{right:26px;top:84px;transform:rotate(15deg);color:rgba(72,255,135,.72)!important}.map-route{z-index:10!important}.pin{z-index:12!important}.map-chip,.map-gps{z-index:13!important}.map-chip-b{right:12px!important;top:42px!important}.map-chip-a{left:12px!important;bottom:30px!important}
+
+/* Logo firme: iluminación visible, no zoom */
+.brand-logo,.hero-logo-card img,.footer img,.splash-logo{animation:tilaPulseLight 4.2s ease-in-out infinite!important;transform:none!important}.hero-logo-card::after{animation:tilaLogoSweep 4.8s ease-in-out infinite!important;background:linear-gradient(105deg,transparent 30%,rgba(252,196,3,.0) 40%,rgba(252,196,3,.38) 50%,rgba(255,255,255,.16) 54%,rgba(252,196,3,.0) 65%,transparent 75%)!important}.footer{position:relative;overflow:hidden}.footer::before{content:"";position:absolute;left:50%;top:70px;width:260px;height:260px;transform:translateX(-50%);background:radial-gradient(circle,rgba(252,196,3,.18),transparent 68%);filter:blur(6px);animation:footerLogoAura 4.2s ease-in-out infinite;pointer-events:none}@keyframes tilaPulseLight{0%,100%{filter:drop-shadow(0 0 6px rgba(252,196,3,.12)) drop-shadow(0 0 20px rgba(252,196,3,.08)) brightness(1)}45%{filter:drop-shadow(0 0 22px rgba(252,196,3,.46)) drop-shadow(0 0 72px rgba(252,196,3,.26)) brightness(1.13) contrast(1.06)}60%{filter:drop-shadow(0 0 15px rgba(252,196,3,.32)) drop-shadow(0 0 52px rgba(252,196,3,.18)) brightness(1.08)}}@keyframes footerLogoAura{0%,100%{opacity:.18;transform:translateX(-50%) scale(.92)}50%{opacity:.62;transform:translateX(-50%) scale(1.06)}}
+
+@media(max-width:720px){.fake-map{height:230px!important}.road{opacity:.95}.footer-actions{gap:10px}.contact-btn.small{width:100%;max-width:280px}.street{font-size:7.5px!important}}
+
+/* ===== TILA MAPA DEFINITIVO: estilo app, Puerto Madero → Retiro, animado ===== */
+.dashboard-grid{grid-template-columns:.9fr 1.55fr .9fr!important;align-items:stretch!important;max-width:1280px!important}.gps-panel{min-height:560px!important;padding:34px!important;border-color:rgba(252,196,3,.34)!important;box-shadow:0 28px 90px rgba(0,0,0,.52), inset 0 1px 0 rgba(255,255,255,.03)!important}.gps-panel .label-mini{font-size:15px!important;color:#a5a5a5!important;letter-spacing:.16em!important}.gps-panel h3{font-size:clamp(38px,4vw,58px)!important;line-height:.96!important;color:var(--gold)!important;text-transform:none!important;margin:18px 0 22px!important;letter-spacing:-.055em!important}.tila-live-map{height:430px!important;border-radius:28px!important;border:1px solid rgba(252,196,3,.36)!important;background:#061014!important;box-shadow:0 0 0 1px rgba(255,255,255,.04) inset,0 0 80px rgba(252,196,3,.06),0 24px 70px rgba(0,0,0,.55)!important;isolation:isolate}.tila-live-map:before{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;background-image:linear-gradient(90deg,rgba(140,165,185,.055) 1px,transparent 1px),linear-gradient(0deg,rgba(140,165,185,.045) 1px,transparent 1px),radial-gradient(circle at 12% 82%,rgba(252,196,3,.12),transparent 22%),radial-gradient(circle at 87% 16%,rgba(28,255,128,.13),transparent 24%)!important;background-size:34px 34px,34px 34px,100% 100%,100% 100%!important;opacity:1!important}.tila-live-map:after{content:""!important;position:absolute!important;inset:0!important;z-index:18!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(0,0,0,.42),transparent 18%,transparent 82%,rgba(0,0,0,.36)),linear-gradient(180deg,rgba(0,0,0,.18),transparent 34%,rgba(0,0,0,.38)),radial-gradient(circle at 50% 48%,transparent 42%,rgba(0,0,0,.34) 100%)!important}.tila-live-map .map-water{z-index:2!important;right:-74px!important;top:-54px!important;width:245px!important;height:560px!important;border-left:1px solid rgba(252,196,3,.20)!important;background:linear-gradient(180deg,rgba(11,56,80,.66),rgba(2,21,33,.86))!important;transform:rotate(13deg)!important;opacity:.9!important;box-shadow:-22px 0 70px rgba(0,0,0,.40) inset!important}.tila-live-map .road{z-index:4!important;position:absolute!important;height:3px!important;background:rgba(160,180,194,.12)!important;border-radius:999px!important;box-shadow:0 0 0 1px rgba(255,255,255,.02),0 0 12px rgba(120,150,175,.04)!important;transform-origin:left center!important}.tila-live-map .road::after{content:"";position:absolute;left:0;right:0;top:1px;height:1px;background:rgba(230,235,240,.10);border-radius:inherit}.tila-live-map .r1{left:-7%;top:13%;width:116%;transform:rotate(8deg)}.tila-live-map .r2{left:-10%;top:25%;width:122%;transform:rotate(-14deg)}.tila-live-map .r3{left:-12%;top:39%;width:112%;transform:rotate(15deg)}.tila-live-map .r4{left:-8%;top:57%;width:118%;transform:rotate(-9deg)}.tila-live-map .r5{left:-9%;top:75%;width:110%;transform:rotate(19deg)}.tila-live-map .r6{left:3%;top:91%;width:105%;transform:rotate(-19deg)}.tila-live-map .r7{left:8%;top:-6%;width:88%;transform:rotate(58deg)}.tila-live-map .r8{left:20%;top:-8%;width:95%;transform:rotate(75deg)}.tila-live-map .r9{left:35%;top:-10%;width:88%;transform:rotate(96deg)}.tila-live-map .r10{left:52%;top:-8%;width:86%;transform:rotate(116deg)}.tila-live-map .r11{left:66%;top:1%;width:70%;transform:rotate(135deg)}.tila-live-map .r12{left:5%;top:48%;width:48%;transform:rotate(44deg)}.tila-live-map .r13{left:14%;top:64%;width:58%;transform:rotate(-42deg)}.tila-live-map .r14{left:48%;top:31%;width:42%;transform:rotate(-36deg)}.tila-live-map .r15{left:40%;top:69%;width:55%;transform:rotate(32deg)}.tila-live-map .r16{left:64%;top:52%;width:50%;transform:rotate(-24deg)}.tila-live-map .r17{left:72%;top:24%;width:46%;transform:rotate(18deg)}.tila-live-map .r18{left:27%;top:6%;width:52%;transform:rotate(-22deg)}.district{position:absolute;z-index:3;color:rgba(255,255,255,.08);font-size:32px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;pointer-events:none}.district-1{left:8%;bottom:8%;transform:rotate(-14deg)}.district-2{right:9%;top:6%;transform:rotate(-28deg);color:rgba(72,255,135,.08)}.district-3{left:35%;top:42%;font-size:24px;transform:rotate(-12deg)}.tila-live-map .street{z-index:14!important;color:rgba(226,233,240,.62)!important;background:transparent!important;text-shadow:0 2px 12px #000,0 0 2px #000!important;font-size:12px!important;font-weight:900!important;letter-spacing:.14em!important}.tila-live-map .street-1{left:15%;bottom:8%;transform:rotate(-21deg)}.tila-live-map .street-2{right:11%;top:58%;transform:rotate(-18deg)}.tila-live-map .street-3{right:8%;top:38%;transform:rotate(-18deg)}.tila-live-map .street-4{right:19%;top:13%;transform:rotate(-54deg)}.tila-live-map .street-5{left:31%;top:56%;transform:rotate(-24deg)}.tila-live-map .street-6{left:18%;top:30%;transform:rotate(16deg)}.tila-live-map .street-7{left:46%;top:25%;transform:rotate(-36deg)}.tila-live-map .street-8{right:3%;bottom:24%;transform:rotate(-20deg);color:rgba(72,255,135,.50)!important}.tila-live-map .map-route{z-index:12!important;position:absolute!important;inset:0!important;overflow:visible!important}.tila-live-map .map-route-glow{stroke:rgba(252,196,3,.24)!important;stroke-width:24!important;filter:blur(5px)!important}.tila-live-map .map-route-line{stroke:var(--gold)!important;stroke-width:7!important;stroke-dasharray:18 13!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:drop-shadow(0 0 14px rgba(252,196,3,.88)) drop-shadow(0 0 30px rgba(252,196,3,.35))!important;animation:tilaRouteDash 1.35s linear infinite!important}.moving-gps{fill:#fff;filter:drop-shadow(0 0 8px #fff) drop-shadow(0 0 20px var(--gold))}.tila-live-map .pin{z-index:15!important;width:44px!important;height:44px!important;left:calc(13.7% - 22px)!important;top:calc(81.3% - 22px)!important;font-size:17px!important;box-shadow:0 0 0 15px rgba(252,196,3,.20),0 0 42px var(--gold),0 0 90px rgba(252,196,3,.26)!important}.tila-live-map .pin.second{left:calc(87% - 22px)!important;top:calc(17.3% - 22px)!important;background:#24e86b!important;box-shadow:0 0 0 15px rgba(36,232,107,.21),0 0 42px #24e86b,0 0 86px rgba(36,232,107,.30)!important}.tila-live-map .pin::after{content:"";position:absolute;inset:-18px;border-radius:50%;border:1px solid currentColor;opacity:.35;animation:tilaPinRadar 2.2s ease-out infinite}.tila-live-map .pin.second::after{animation-delay:.4s}.tila-live-map .map-chip{z-index:16!important;font-size:15px!important;padding:12px 18px!important;background:rgba(0,0,0,.84)!important;backdrop-filter:blur(8px)!important;border-radius:999px!important;box-shadow:0 12px 34px rgba(0,0,0,.45)!important}.tila-live-map .map-chip-a{left:9%!important;bottom:8%!important;border-color:rgba(252,196,3,.56)!important}.tila-live-map .map-chip-b{right:5%!important;top:19%!important;border-color:rgba(36,232,107,.55)!important}.tila-live-map .map-gps{z-index:16!important;left:6%!important;top:10%!important;font-size:14px!important;padding:13px 18px!important;border:1px solid rgba(36,232,107,.65)!important;color:#33ff85!important;background:rgba(0,34,15,.88)!important;box-shadow:0 0 30px rgba(36,232,107,.16)!important}.map-update{position:absolute;z-index:16;right:6%;bottom:8%;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.62);background:rgba(0,0,0,.52);border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:10px 13px}.tila-live-map .map-gps::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#33ff85;margin-right:8px;box-shadow:0 0 12px #33ff85;animation:tilaGpsBlink 1.2s ease-in-out infinite}.tila-live-map .map-gps{font-size:0!important}.tila-live-map .map-gps::after{content:"GPS ACTIVO";font-size:14px}@keyframes tilaRouteDash{to{stroke-dashoffset:-62}}@keyframes tilaPinRadar{0%{transform:scale(.55);opacity:.55}100%{transform:scale(1.85);opacity:0}}@keyframes tilaGpsBlink{0%,100%{opacity:.45}50%{opacity:1}}@media(max-width:1040px){.dashboard-grid{grid-template-columns:1fr!important}.gps-panel{min-height:auto!important}.tila-live-map{height:420px!important}}@media(max-width:720px){.gps-panel{padding:24px!important}.gps-panel h3{font-size:40px!important}.tila-live-map{height:330px!important;border-radius:24px!important}.district{font-size:20px}.tila-live-map .street{font-size:8px!important}.tila-live-map .map-chip{font-size:11px!important;padding:8px 11px!important}.tila-live-map .map-gps{padding:9px 12px!important}.tila-live-map .map-gps::after{font-size:11px}.map-update{display:none}.tila-live-map .pin{width:34px!important;height:34px!important;font-size:13px!important}}
+
+/* ===== TILA MAPA EXACTO FINAL: imagen real solicitada, sin overlays ===== */
+.tila-live-map,
+.fake-map.tila-live-map{
+  background: #111 url('./mapa-tila-ruta.png') center center / cover no-repeat !important;
+  border: 1px solid rgba(252,196,3,.36) !important;
+  box-shadow: 0 0 0 1px rgba(252,196,3,.16) inset, 0 24px 70px rgba(0,0,0,.55), 0 0 40px rgba(252,196,3,.08) !important;
+  overflow: hidden !important;
+}
+.tila-live-map::before,
+.tila-live-map::after,
+.fake-map.tila-live-map::before,
+.fake-map.tila-live-map::after{
+  content: none !important;
+  display: none !important;
+}
+.tila-live-map > *,
+.fake-map.tila-live-map > *{
+  display: none !important;
+}
+@media(max-width:720px){
+  .tila-live-map,
+  .fake-map.tila-live-map{
+    background-position: center center !important;
+  }
+}
