@@ -1,7 +1,7 @@
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const FROM_ADDRESS = 'TILA Web <no-reply@tilalogistica.com>';
-const TO_ADDRESS = 'logisticatila@gmail.com';
+const TO_ADDRESS = 'contacto@tilalogistica.com';
 
 const LIMITS = {
   nombre: 100,
