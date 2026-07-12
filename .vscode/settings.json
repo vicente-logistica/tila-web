@@ -1,0 +1,10 @@
+{
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "search.exclude": {
+    "**/.git": true,
+    "**/node_modules": true
+  },
+  "files.exclude": {
+    "**/.git": true
+  }
+}
