@@ -1,5 +1,11 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    {"source":"/terminos","destination":"https://tila-logistica.vercel.app/terminos","permanent":false},
+    {"source":"/privacidad","destination":"https://tila-logistica.vercel.app/privacidad","permanent":false},
+    {"source":"/contrato-transportista","destination":"https://tila-logistica.vercel.app/contrato-transportista","permanent":false},
+    {"source":"/eliminar-cuenta","destination":"https://tila-logistica.vercel.app/eliminar-cuenta","permanent":false}
+  ],
   "headers": [
     {"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"X-Frame-Options","value":"DENY"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}
   ]
