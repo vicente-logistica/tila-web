@@ -435,3 +435,21 @@ body:has(.legal-modal:target){
 .support-docs{display:grid;gap:12px;margin-top:24px;align-content:start}
 .support-docs a{background:#202020;border:1px solid #333;border-radius:16px;padding:18px;color:#fff;font-weight:800}
 .support-docs a:hover{border-color:var(--gold)}
+
+/* ===== Demostraciones: MI BILLETERA y pago pendiente (sin tonos marrones) ===== */
+.phone-panel button.wallet-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#0038E0;border:2px solid #00A3FF;color:var(--gold);font-family:inherit;font-size:19px;font-weight:900;letter-spacing:.03em;line-height:1;padding:12px 34px;box-shadow:0 0 10px rgba(0,163,255,.38),inset 0 0 6px rgba(0,163,255,.16)}
+.phone-panel button.wallet-btn .wallet-icon{width:40px;height:36px;flex:none;display:block}
+@media(max-width:420px){.phone-panel button.wallet-btn{font-size:17px;gap:10px;padding:10px 20px}}
+.warning-line{border:1px solid #ff2a2a;background:#B00000;color:#fff}
+
+/* ===== Contacto simplificado: correo junto a teléfono y WhatsApp; pie con número único ===== */
+.phone-link.mail svg{color:var(--gold)}
+.footer-contact{display:flex;justify-content:center;align-items:center;gap:12px;margin:-4px 0 14px;color:#ddd;font-weight:700}
+.footer-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid #333;background:#111;transition:transform .2s ease,border-color .2s ease}
+.footer-icon svg{width:20px;height:20px}
+.footer-icon.tel{color:var(--gold)}
+.footer-icon.wa{color:#25D366}
+.footer-icon:hover,.footer-icon:focus-visible{transform:translateY(-2px);border-color:var(--gold)}
+.footer-icon.wa:hover,.footer-icon.wa:focus-visible{border-color:#25D366}
+.footer-icon:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.footer-number{margin-left:4px;white-space:nowrap}
