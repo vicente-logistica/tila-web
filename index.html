@@ -3,6 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <style>
+    /* Estilos críticos: fondo negro y cargador desde el primer pintado, antes de que llegue style.css */
+    html,body{margin:0;background:#000;color:#f4f4f4}
+    html{color-scheme:dark}
+    .splash{position:fixed;inset:0;z-index:50;background:#000;display:grid;place-items:center}
+    .splash-logo{width:min(440px,74vw);height:auto;border-radius:16px}
+  </style>
   <title>TILA — Tecnología Inteligente Logística Argentina</title>
   <meta name="description" content="TILA es Tecnología Inteligente Logística Argentina: una plataforma con trazabilidad, GPS en tiempo real, estados operativos y control digital." />
   <meta name="robots" content="index, follow" />
